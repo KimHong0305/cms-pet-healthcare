@@ -3,6 +3,25 @@
 
 @theme {
   --font-lato: "Lato", "sans-serif";
+
+  --color-primary: #6e39cb;
+  --color-primary-100: #deccfe;
+
+  --color-secondary: #533fe4;
+  --color-secondary-100: #533fe44d;
+
+  --color-danger: #f93131;
+  --color-danger-100: #f931314d;
+
+  --color-success: #2dccff;
+  --color-success-100: #2dccff4d;
+
+  --color-normal: #3a3541;
+  --color-light: #dbdcde;
+  --color-light-800: #89868d;
+  --color-background: #f4f5f9;
+
+  --shadow-base: 0px 0px 4px rgba(0, 0, 0, 0.15);
 }
 
 @layer base {
